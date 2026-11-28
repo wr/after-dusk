@@ -74,6 +74,10 @@ Other homages and revivals:
 - [flying-toasters-xscreensaver](https://github.com/torunar/flying-toasters-xscreensaver): for
   XScreensaver on Linux.
 
+## Getting help
+
+Questions? Ask in [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k), where other builders can help too. Found a bug or want a feature? Open an [issue](https://github.com/wr/after-dusk/issues).
+
 ## License
 
 After Dusk's code is MIT-licensed (see [LICENSE](LICENSE)). The disk also includes Apple's DOS
